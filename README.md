@@ -1,6 +1,6 @@
-# Egypt 2026: Gold and Fuel Prices
+# Gold and Fuel Prices
 
-Dataset and visualization for the Winter School data task.
+Dataset and visualization task.
 
 ## Contents
 
